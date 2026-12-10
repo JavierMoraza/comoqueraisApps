@@ -38,4 +38,16 @@
     <string name="paleta_colores_app">Paleta Colores App</string>
     <string name="paleta_de_colores">PALETA DE COLORES</string>
     <string name="cambiar_color">CAMBIAR COLOR</string>
+    <string name="white">Blanco</string>
+    <string name="red">rojo</string>
+    <string name="orange">naranja</string>
+    <string name="yellow">amarillo</string>
+    <string name="green">verde</string>
+    <string name="cyan">Cián</string>
+    <string name="blue">azul</string>
+    <string name="violet">violeta</string>
+    <string name="gray">gris</string>
+    <string name="black">negro</string>
+    <string name="initial_message1">Score 10 points hunting black dots. Don\'t crash with green circles!</string>
+    <string name="initial_message2">Press arrow buttons to move...</string>
 </resources>
